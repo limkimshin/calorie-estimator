@@ -99,6 +99,7 @@ Return ONLY a raw JSON object — no markdown, no backticks, no explanation — 
 
       const resp = await fetch("/api/estimate", {
         method: "POST",
+        headers: { "Content-Type": "application/json" }, 
         body: JSON.stringify({
           model: "claude-sonnet-4-20250514",
           max_tokens: 1000,
